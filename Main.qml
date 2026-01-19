@@ -53,9 +53,12 @@ Window {
             TextInput {
                 id: textInput
                 anchors.left: textRect.left
+                anchors.right: textRect.right
                 anchors.verticalCenter: textRect.verticalCenter
                 leftPadding: 10
-                text: "http://127.0.0.1:8080/bbb.flv"
+                text: ""
+                color: "black"
+                selectByMouse: true
             }
         }
 
